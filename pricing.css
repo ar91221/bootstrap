@@ -1,0 +1,72 @@
+.pricing{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+    text-align: center;
+}
+.pricing-cards{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    
+}
+.pricing-cards>.card{
+    text-align: center;
+    margin: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    border: 1px solid #000000;
+    border-radius: 8px;
+    padding: 20px;
+    width: 350px;
+    height: 550px;
+    background: linear-gradient(45deg, #dacbcf, #e6e2e2);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.card>div{
+    text-align: center;
+    margin: 20px;
+    font-size: 12px;
+    border: 1px solid #000000;
+    border-radius: 8px;
+    padding: 20px;
+    background: linear-gradient(125deg, #4788e3, #e6e2e2);
+    position: relative;
+}
+li{
+    text-align: left;
+    margin: 10px;
+}
+button{
+    padding: 5px 5px;
+    background-color: #244dd3;
+    color: white;
+    border: 2px solid #7b95eb;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 150px;
+}
+body{
+    background: linear-gradient(125deg, #c5c0d2, #e6e2e2);
+}
+.badge {
+  position: absolute;
+  top: -12px; 
+  left: 50%;
+  transform: translateX(-50%); 
+  background-color: #fef08a;
+  color: #854d0e; 
+  font-size: 0.75rem; 
+  font-weight: bold;
+  padding: 4px 12px;
+  border-radius: 9999px; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  white-space: nowrap; 
+}
