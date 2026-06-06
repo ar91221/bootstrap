@@ -1,0 +1,105 @@
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(125deg, #a989fa, #f6b3b3);
+    
+}
+.profile-card{
+    position: relative;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    border: 1px solid #d5bebe;
+    border-radius: 15px;
+    width: 350px;
+    height: auto;
+    background: linear-gradient(45deg, #dacbcf, #e6e2e2);
+    box-shadow: 0 4px 8px rgba(255, 65, 65, 0.89);
+}
+.add{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 20; 
+}
+.add>img{
+   
+    width: 40px;
+    height: 40px;
+    border: 2px solid #7390ba;
+    border-radius:50%;
+    background-color: #de8181;
+    box-shadow: 0 4px 8px rgba(255, 65, 65, 0.89);
+    cursor: pointer;  
+     
+}
+.cover-image{
+    width: 100%;
+    height: 200px;
+    border-radius: 8px 8px 0 0;
+    border-radius: 8px 8px 0 0;
+    margin:none;
+}
+.cover-image>img{
+    width: 100%;
+    height: 150px;
+    border-radius: 10px 10px 10px 10px;
+    object-fit: cover;
+}
+.profile{
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+    border: 5px solid #de8181;
+    margin-top: -110px;
+    margin-bottom: 20px;
+    display: block;
+    box-shadow: 0 4px 8px rgba(255, 65, 65, 0.89);
+}
+.profile>img{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+
+.stats{
+    display: flex;
+    flex-direction: row;
+    border: 1px solid #f0e8e8;
+    border-radius: 15px;
+    width: 80%;
+    height: 100px;
+    margin-bottom: 30px;
+    justify-content: space-around;
+    background: linear-gradient(125deg, #7390ba, #e6e2e2);
+    box-shadow: 0 4px 8px rgba(255, 65, 65, 0.89);
+}
+.social-icons{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+    height: 50px;
+    margin-top: -20px;
+    margin-bottom: 20px;
+}
+.social-icons>img{
+    width: 30px;
+    height: 30px;
+}
+
+h2 {
+    margin-bottom: 2px;  
+}
+
+p {
+    margin-top: 2px;    
+}

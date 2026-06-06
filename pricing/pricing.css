@@ -57,16 +57,16 @@ body{
     background: linear-gradient(125deg, #c5c0d2, #e6e2e2);
 }
 .badge {
-  position: absolute;
-  top: -12px; 
-  left: 50%;
-  transform: translateX(-50%); 
-  background-color: #fef08a;
-  color: #854d0e; 
-  font-size: 0.75rem; 
-  font-weight: bold;
-  padding: 4px 12px;
-  border-radius: 9999px; 
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
-  white-space: nowrap; 
+position: absolute;
+top: -12px; 
+left: 50%;
+transform: translateX(-50%); 
+background-color: #fef08a;
+color: #854d0e; 
+font-size: 0.75rem; 
+font-weight: bold;
+padding: 4px 12px;
+border-radius: 9999px; 
+box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+white-space: nowrap; 
 }
